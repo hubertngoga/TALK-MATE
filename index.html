@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practice spoken English with people around the world on Talk Mate.">
+  <title>Talk Mate — Speak English. Build Confidence.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Talk Mate home"><span class="brand-mark">T</span> talk<span>mate</span></a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#rooms">Live rooms</a><a href="#how">How it works</a><a href="#topics">Topics</a>
+    </nav>
+    <button class="button button-outline" id="signInBtn">Sign in</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR GLOBAL ENGLISH COMMUNITY</div>
+        <h1>Speak more.<br><span>Worry less.</span></h1>
+        <p class="hero-lead">Meet people from around the world and build your English confidence through real conversations.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#rooms">Explore live rooms <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#how">See how it works</a>
+        </div>
+        <div class="social-proof"><div class="avatar-stack"><i>J</i><i>M</i><i>A</i><i>+</i></div><span>A welcoming place to practise, one conversation at a time.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a friendly conversation">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="chat-bubble bubble-one">Hi! Where are you from? <span>👋</span></div>
+        <div class="chat-bubble bubble-two"><span>🌍</span> I'm from Brazil!</div>
+        <div class="person person-one"><div class="person-head">😊</div><div class="person-body"></div></div>
+        <div class="person person-two"><div class="person-head">🙂</div><div class="person-body"></div></div>
+        <div class="floating-note"><span class="note-icon">♫</span><span><b>Real voices</b><small>Real connections</small></span></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Talk Mate benefits">
+      <div><b>Worldwide</b><span>Meet different cultures</span></div>
+      <div><b>All levels</b><span>Start where you are</span></div>
+      <div><b>Speak freely</b><span>Learn by doing</span></div>
+    </section>
+
+    <section class="section" id="rooms">
+      <div class="section-heading">
+        <div><div class="eyebrow">FIND YOUR PEOPLE</div><h2>Explore conversation rooms</h2><p>Choose a room that matches your level or mood.</p></div>
+        <span class="live-label"><span class="pulse"></span> DEMO ROOMS</span>
+      </div>
+      <div class="filters" role="group" aria-label="Filter rooms">
+        <button class="filter active" data-filter="all">All rooms</button>
+        <button class="filter" data-filter="beginner">Beginner</button>
+        <button class="filter" data-filter="intermediate">Intermediate</button>
+        <button class="filter" data-filter="advanced">Advanced</button>
+      </div>
+      <div class="room-grid" id="roomGrid">
+        <article class="room-card" data-level="beginner">
+          <div class="room-top peach"><span class="room-emoji">☕</span><span class="room-tag">A1–A2</span></div>
+          <div class="room-content"><div class="room-title"><h3>Everyday English</h3><span class="status-dot"></span></div><p>Talk about your day, hobbies and daily life.</p><div class="room-bottom"><span>Beginner friendly</span><button class="join-btn" data-room="Everyday English">View room →</button></div></div>
+        </article>
+        <article class="room-card" data-level="intermediate">
+          <div class="room-top lavender"><span class="room-emoji">🌍</span><span class="room-tag">B1–B2</span></div>
+          <div class="room-content"><div class="room-title"><h3>Culture Exchange</h3><span class="status-dot"></span></div><p>Share traditions, food and stories from your country.</p><div class="room-bottom"><span>Intermediate</span><button class="join-btn" data-room="Culture Exchange">View room →</button></div></div>
+        </article>
+        <article class="room-card" data-level="advanced">
+          <div class="room-top mint"><span class="room-emoji">🎙️</span><span class="room-tag">C1–C2</span></div>
+          <div class="room-content"><div class="room-title"><h3>Ideas & Debate</h3><span class="status-dot"></span></div><p>Discuss big ideas and practise expressing opinions.</p><div class="room-bottom"><span>Advanced</span><button class="join-btn" data-room="Ideas & Debate">View room →</button></div></div>
+        </article>
+      </div>
+      <p class="demo-note">These are preview rooms. Live audio and real members will be connected in the next development stage.</p>
+    </section>
+
+    <section class="practice-section" id="topics">
+      <div class="practice-copy"><div class="eyebrow">NEVER RUN OUT OF THINGS TO SAY</div><h2>A little topic.<br><span>A big conversation.</span></h2><p>Pick a simple question and let the conversation flow. New prompts will help you practise naturally.</p><button class="button button-dark" id="topicBtn">Give me a topic <span>↗</span></button></div>
+      <div class="topic-card"><span class="topic-kicker">TODAY'S CONVERSATION STARTER</span><div class="topic-icon">💬</div><h3 id="topicText">If you could visit any country, where would you go and why?</h3><span class="topic-hint">Take turns asking follow-up questions.</span></div>
+    </section>
+
+    <section class="how-section" id="how">
+      <div class="eyebrow">SIMPLE BY DESIGN</div><h2>Your next conversation is three steps away.</h2>
+      <div class="steps">
+        <div class="step"><span>01</span><div class="step-icon">👤</div><h3>Create your profile</h3><p>Tell the community your name and English level.</p></div>
+        <div class="step"><span>02</span><div class="step-icon">🔎</div><h3>Find a room</h3><p>Choose a topic and meet people from anywhere.</p></div>
+        <div class="step"><span>03</span><div class="step-icon">🎧</div><h3>Start speaking</h3><p>Listen, share and grow more confident every day.</p></div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div><div class="eyebrow">YOUR VOICE BELONGS HERE</div><h2>Ready to say hello<br>to the world?</h2></div>
+      <a class="button button-primary" href="#rooms">Find a conversation <span>→</span></a>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">T</span> talk<span>mate</span></a><p>Speak English. Build confidence. Connect globally.</p><small>© <span id="year"></span> Talk Mate. Be kind. Keep practising.</small></footer>
+
+  <dialog id="roomDialog" class="modal">
+    <button class="modal-close" id="closeDialog" aria-label="Close">×</button>
+    <div class="modal-icon">🎧</div><div class="eyebrow">ROOM PREVIEW</div>
+    <h2 id="dialogTitle">Everyday English</h2>
+    <p>This room is part of the Talk Mate preview. Live voice conversations, accounts and room membership are not connected yet.</p>
+    <div class="notice">Coming next: secure sign-in, real members and live audio rooms.</div>
+    <button class="button button-primary full" id="notifyBtn">I'm interested</button>
+    <p class="feedback" id="feedback" aria-live="polite"></p>
+  </dialog>
+
+  <dialog id="signInDialog" class="modal">
+    <button class="modal-close" id="closeSignIn" aria-label="Close">×</button>
+    <div class="modal-icon">👋</div><div class="eyebrow">WELCOME TO TALK MATE</div>
+    <h2>Sign in is coming soon</h2>
+    <p>We're preparing secure account creation so you can keep your profile and join conversations.</p>
+    <div class="notice">This preview does not collect or store personal information.</div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
