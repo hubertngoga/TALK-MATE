@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "talk-mate",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "talk-mate-db",
+      "database_id": "aab1950b-0499-42a1-9556-e7096f775a3f"
+    }
+  ]
+}
