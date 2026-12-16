@@ -112,7 +112,10 @@
     <div class="modal-icon">👋</div><div class="eyebrow">JOIN THE COMMUNITY</div>
     <h2>Create your Talk Mate account</h2>
     <p>Set up your profile to get ready for conversations.</p>
-    <form id="registerForm" class="auth-form">
+    <form id="registerForm" class="auth-form"> <a href="/auth/google" class="button button-outline full google-login">
+  <span>G</span> Continue with Google
+</a>
+<div class="auth-divider">OR</div>
       <label>Full name<input name="full_name" type="text" autocomplete="name" minlength="2" maxlength="80" required></label>
       <label>Email address<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
       <label>Password<input name="password" type="password" autocomplete="new-password" minlength="10" required><small>Use at least 10 characters.</small></label>
