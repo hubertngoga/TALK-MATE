@@ -16,7 +16,7 @@
     <nav class="nav-links" aria-label="Main navigation">
       <a href="#rooms">Live rooms</a><a href="#how">How it works</a><a href="#topics">Topics</a>
     </nav>
-    <button class="button button-outline" id="signInBtn">Sign in</button>
+    <button class="button button-outline" id="signInBtn">Create account</button>
   </header>
 
   <main>
@@ -107,12 +107,21 @@
     <p class="feedback" id="feedback" aria-live="polite"></p>
   </dialog>
 
-  <dialog id="signInDialog" class="modal">
+  <dialog id="signInDialog" class="modal auth-modal">
     <button class="modal-close" id="closeSignIn" aria-label="Close">×</button>
-    <div class="modal-icon">👋</div><div class="eyebrow">WELCOME TO TALK MATE</div>
-    <h2>Sign in is coming soon</h2>
-    <p>We're preparing secure account creation so you can keep your profile and join conversations.</p>
-    <div class="notice">This preview does not collect or store personal information.</div>
+    <div class="modal-icon">👋</div><div class="eyebrow">JOIN THE COMMUNITY</div>
+    <h2>Create your Talk Mate account</h2>
+    <p>Set up your profile to get ready for conversations.</p>
+    <form id="registerForm" class="auth-form">
+      <label>Full name<input name="full_name" type="text" autocomplete="name" minlength="2" maxlength="80" required></label>
+      <label>Email address<input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label>Password<input name="password" type="password" autocomplete="new-password" minlength="10" required><small>Use at least 10 characters.</small></label>
+      <label>Country<input name="country" type="text" autocomplete="country-name" maxlength="80" required></label>
+      <label>English level<select name="english_level" required><option value="">Choose your level</option><option value="Beginner">Beginner (A1–A2)</option><option value="Intermediate">Intermediate (B1–B2)</option><option value="Advanced">Advanced (C1–C2)</option></select></label>
+      <button class="button button-primary full" id="registerSubmit" type="submit">Create account</button>
+      <p class="feedback" id="registerFeedback" role="status" aria-live="polite"></p>
+    </form>
+    <div class="notice">Your password is securely hashed before it is stored. Never share your password with anyone.</div>
   </dialog>
   <script src="app.js"></script>
 </body>
