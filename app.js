@@ -21,6 +21,32 @@ document.getElementById("notifyBtn").addEventListener("click", () => {
 document.getElementById("signInBtn").addEventListener("click", () => signInDialog.showModal());
 document.getElementById("closeSignIn").addEventListener("click", () => signInDialog.close());
 
+const registerForm = document.getElementById("registerForm");
+registerForm.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const feedback = document.getElementById("registerFeedback");
+  const submit = document.getElementById("registerSubmit");
+  const formData = new FormData(registerForm);
+  const payload = Object.fromEntries(formData.entries());
+  feedback.textContent = "Creating your account...";
+  submit.disabled = true;
+  try {
+    const response = await fetch("/api/register", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error || "Registration failed. Please try again.");
+    feedback.textContent = "Your account has been created successfully. Welcome to Talk Mate!";
+    registerForm.reset();
+  } catch (error) {
+    feedback.textContent = error.message || "Something went wrong. Please try again.";
+  } finally {
+    submit.disabled = false;
+  }
+});
+
 const topics = [
   "If you could visit any country, where would you go and why?",
   "What is one skill you would love to learn?",
