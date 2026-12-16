@@ -35,7 +35,7 @@ export default {
         if (fullName.length < 2 || fullName.length > 80) {
           return Response.json({ error: "Enter a name between 2 and 80 characters." }, { status: 400 });
         }
-        if (!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email) || email.length > 254) {
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254) {
           return Response.json({ error: "Enter a valid email address." }, { status: 400 });
         }
         if (password.length < 10 || password.length > 128) {
